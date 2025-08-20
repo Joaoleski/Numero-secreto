@@ -1,5 +1,5 @@
 alert("Seja bem vindo!");
-let dificuldade = parseInt(prompt("Digite um numero maximo que o desafio pode sortear"));
+let dificuldade = parseInt(prompt("Digite um numero maximo que o desafio pode atigir"));
 let numeroSecreto = parseInt(Math.random() * dificuldade + 1);
 let chute;
 let tentativas = 1;
